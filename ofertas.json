@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1795969851625,
+ "atualizadoEm": 1795980648527,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 71,
+   "titulo": "Desengordurante Spray Potente Multiuso Cozinha Fogão e Air Fryer 300ml Super Dom",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mnk918w4fsw146",
+   "link": "https://s.shopee.com.br/1W17dgwRMn",
+   "preco": 15.99,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": 50,
+   "youtube": "https://youtube.com/shorts/tjrzB_7Ucgw",
+   "em": 1795980648132
+  },
   {
    "numero": 70,
    "titulo": "Conversor Energia Starlink Mini 12v/24v Para 30v Veicular",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/Vg3CUwmf3PI",
    "em": 1794933043229
-  },
-  {
-   "numero": 31,
-   "titulo": "Celular Samsung Galaxy A17 5g Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_673019-MLA99706545834_122025-F.jpg",
-   "link": "https://meli.la/2YYAGAL",
-   "preco": 1349,
-   "aPartirDe": false,
-   "precoAntes": 2749,
-   "desconto": 50,
-   "youtube": "https://youtube.com/shorts/OnFN_K7Jm1g",
-   "em": 1794846625803
   }
  ]
 }

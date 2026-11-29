@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1795912248399,
+ "atualizadoEm": 1795969851625,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 70,
+   "titulo": "Conversor Energia Starlink Mini 12v/24v Para 30v Veicular",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_903987-MLB109882404995_032026-F.jpg",
+   "link": "https://meli.la/2Yeb1pG",
+   "preco": 114.9,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/_2ZMEZ2H-DM",
+   "em": 1795969850732
+  },
   {
    "numero": 69,
    "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida, 2 Microfones",
@@ -508,19 +521,6 @@
    "desconto": 50,
    "youtube": "https://youtube.com/shorts/OnFN_K7Jm1g",
    "em": 1794846625803
-  },
-  {
-   "numero": 30,
-   "titulo": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
-   "loja": "amazon",
-   "imagem": "https://m.media-amazon.com/images/I/61k0+bqK+LL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.com.br/dp/B0DC74428B?tag=valeoclick0e-20",
-   "preco": 26.48,
-   "aPartirDe": false,
-   "precoAntes": 42.34,
-   "desconto": 37,
-   "youtube": "https://youtube.com/shorts/B5pSV8GuFI8",
-   "em": 1794835819065
   }
  ]
 }

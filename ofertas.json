@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796056244464,
+ "atualizadoEm": 1796067044970,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 75,
+   "titulo": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_769268-MLB122211069577_112026-F.jpg",
+   "link": "https://meli.la/2i5MkRq",
+   "preco": 227.29,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/P4d3ZzyUswA",
+   "em": 1796067044406
+  },
   {
    "numero": 74,
    "titulo": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c Viagens los E Android Compatível Com IPhone Samsung Motorola Xiaomi Preto Nixzen",
@@ -508,19 +521,6 @@
    "desconto": 50,
    "youtube": "https://youtube.com/shorts/X2ha5tdDSpM",
    "em": 1795041049903
-  },
-  {
-   "numero": 35,
-   "titulo": "Bloco De Construção De Natal Série Papai Noel Rena Quebra-Cabeça Montagem Tijolos Decoração De Mesa Brinquedos Infantis Para O Miúdo Presente",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyo-m13xoc765m5ae8",
-   "link": "https://s.shopee.com.br/2gCoPlpghw",
-   "preco": 6.99,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/zpX3ZwvfH2o",
-   "em": 1795019435313
   }
  ]
 }

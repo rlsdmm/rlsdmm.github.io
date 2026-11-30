@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796067044970,
+ "atualizadoEm": 1796077851542,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 76,
+   "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho Fêmea A Prova D'agua área interna e externa LARUNO",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_673765-MLA115824381458_092026-F.jpg",
+   "link": "https://meli.la/21TLQQE",
+   "preco": 61.65,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/9HlHVH7Yi08",
+   "em": 1796077851040
+  },
   {
    "numero": 75,
    "titulo": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/3V9VzN1Tqvc",
    "em": 1795048242469
-  },
-  {
-   "numero": 36,
-   "titulo": "Smartphone Motorola Edge 70 Fusion 5g Fifa World Cup Collection - 256gb 8gb Ram + 16gb Ram Boost, Camera 50mp Sony Lytia 710, Tela 1.5k Extreme Amoled - Grafite",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_675745-MLA111332756891_052026-F.jpg",
-   "link": "https://meli.la/1LuWpPQ",
-   "preco": 1889,
-   "aPartirDe": false,
-   "precoAntes": 3799,
-   "desconto": 50,
-   "youtube": "https://youtube.com/shorts/X2ha5tdDSpM",
-   "em": 1795041049903
   }
  ]
 }

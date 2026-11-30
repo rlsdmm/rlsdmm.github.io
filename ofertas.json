@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1795998633075,
+ "atualizadoEm": 1796056244464,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 74,
+   "titulo": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c Viagens los E Android Compatível Com IPhone Samsung Motorola Xiaomi Preto Nixzen",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_853504-MLA113906530845_062026-F.jpg",
+   "link": "https://meli.la/26nUJgY",
+   "preco": 68.64,
+   "aPartirDe": false,
+   "precoAntes": 129.9,
+   "desconto": 47,
+   "youtube": "https://youtube.com/shorts/9tpJ35li2q4",
+   "em": 1796056243993
+  },
   {
    "numero": 73,
    "titulo": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/zpX3ZwvfH2o",
    "em": 1795019435313
-  },
-  {
-   "numero": 34,
-   "titulo": "Relógio Inteligente Smartwatch GPS Autônomo À prova d'água 3ATM NOVANTE Masculino Feminino Esportivo Digital 530mAh Preto Bluetooth Chamadas Notificações Instantâneas Android IOS Com Lanterna Bússola",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_905711-MLA115745774435_082026-F.jpg",
-   "link": "https://meli.la/2gAc6Tv",
-   "preco": 179.99,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/VRPQX1nmTi4",
-   "em": 1794961826037
   }
  ]
 }

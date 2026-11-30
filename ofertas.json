@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1795991428989,
+ "atualizadoEm": 1795998633075,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 73,
+   "titulo": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_800527-MLA114603389639_072026-F.jpg",
+   "link": "https://meli.la/1dzNqBW",
+   "preco": 1799,
+   "aPartirDe": false,
+   "precoAntes": 3799,
+   "desconto": 52,
+   "youtube": "https://youtube.com/shorts/UAt7KbbwyOA",
+   "em": 1795998632663
+  },
   {
    "numero": 72,
    "titulo": "Philco PAF15C Fritadeira Air Fryer Oven 15 Litros Revestimento Redstone Porta Removível Luz Interna 10 Funções Preta",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/VRPQX1nmTi4",
    "em": 1794961826037
-  },
-  {
-   "numero": 33,
-   "titulo": "Liquidificador Philco 1200W 3L 12 Velocidades Preto PH900",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_766837-MLA98259429221_112025-F.jpg",
-   "link": "https://meli.la/1Gjaewe",
-   "preco": 94.9,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/tp5ySEMT4DQ",
-   "em": 1794954626042
   }
  ]
 }

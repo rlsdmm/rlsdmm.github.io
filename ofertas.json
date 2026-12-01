@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796077851542,
+ "atualizadoEm": 1796142636200,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 78,
+   "titulo": "Moto Elétrica Infantil Mini 3 Rodas Bivolt Marcha Frente Ré Motinha Triciclo Elétrico Maxi Toys",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g3-mf8j5509nkehd4",
+   "link": "https://s.shopee.com.br/8VAwMWV7kU",
+   "preco": 499.9,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": 44,
+   "youtube": "https://youtube.com/shorts/AifEcOnzsmg",
+   "em": 1796142635344
+  },
   {
    "numero": 76,
    "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho Fêmea A Prova D'agua área interna e externa LARUNO",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/82YgC2vtXyw",
    "em": 1795105832480
-  },
-  {
-   "numero": 37,
-   "titulo": "Porta Ovos 4 Andares Rolante em Plástico para Geladeira Organizador 30 Ovos",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mojqsmvf1w5f0e",
-   "link": "https://s.shopee.com.br/AAIpc12D8q",
-   "preco": 13.96,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/3V9VzN1Tqvc",
-   "em": 1795048242469
   }
  ]
 }

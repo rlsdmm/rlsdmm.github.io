@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796164256892,
+ "atualizadoEm": 1796171430974,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 80,
+   "titulo": "Kit 6 Vasos Decorativos C/ Planta Artificial Enfeite Casa Nf Branco",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_716566-MLB94821498406_102025-F.jpg",
+   "link": "https://meli.la/1EJa8Hq",
+   "preco": 39.99,
+   "aPartirDe": false,
+   "precoAntes": 78.9,
+   "desconto": 49,
+   "youtube": "https://youtube.com/shorts/D_H2bOdY9e8",
+   "em": 1796171430451
+  },
   {
    "numero": 79,
    "titulo": "Smartwatch NOVANTE Rosa com Alexa e Chamadas Bluetooth, Tela AMOLED de 1.85\" para Esporte",
@@ -508,19 +521,6 @@
    "desconto": 57,
    "youtube": "https://youtube.com/shorts/oMPssdLihkw",
    "em": 1795134636004
-  },
-  {
-   "numero": 39,
-   "titulo": "Cozedor de Ovos Elétrico Portátil Cozinha à Vapor 110V/220V Cores disponíveis （Branco Azul Rosa Amarelo）",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytb2po8gzk07",
-   "link": "https://s.shopee.com.br/1gKJU0riTV",
-   "preco": 28.09,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/BlsWcrpbCyw",
-   "em": 1795127432747
   }
  ]
 }

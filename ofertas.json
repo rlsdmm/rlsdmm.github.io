@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796315444070,
+ "atualizadoEm": 1796337047150,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 83,
+   "titulo": "Carrinho De Passeio Bebê Alça Reversível Fechamento Compacto Bandeja Removível 0-15kg YouTurn Maxi Baby",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_716358-MLA121287469305_112026-F.jpg",
+   "link": "https://meli.la/11s5BT1",
+   "preco": 381.29,
+   "aPartirDe": false,
+   "precoAntes": 899.9,
+   "desconto": 57,
+   "youtube": "https://youtube.com/shorts/tFk__42BQLc",
+   "em": 1796337046729
+  },
   {
    "numero": 82,
    "titulo": "Patinete Infantil Dobrável 3 Rodas Luz Led Trixy Maxi Toys",
@@ -508,19 +521,6 @@
    "desconto": 60,
    "youtube": "https://youtube.com/shorts/fMpZ-j7xn_Q",
    "em": 1795221040764
-  },
-  {
-   "numero": 42,
-   "titulo": "Fritadeira Elétrica sem oleo Forno Oven Airfryer 12L digital receita programada 2 bandejas espeto giratório 1700W Electrolux EAF90 Grafite 127v por Rita Lobo",
-   "loja": "amazon",
-   "imagem": "https://m.media-amazon.com/images/I/5183mlQX54L._AC_SL1000_.jpg",
-   "link": "https://www.amazon.com.br/dp/B0BYK9KP3W?tag=valeoclick0e-20",
-   "preco": 540.81,
-   "aPartirDe": false,
-   "precoAntes": 1299,
-   "desconto": 58,
-   "youtube": "https://youtube.com/shorts/2aZ1gLhhVq4",
-   "em": 1795213840790
   }
  ]
 }

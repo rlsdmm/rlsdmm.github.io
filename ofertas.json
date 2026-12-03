@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796229043603,
+ "atualizadoEm": 1796315444070,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 82,
+   "titulo": "Patinete Infantil Dobrável 3 Rodas Luz Led Trixy Maxi Toys",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_964411-MLA107401455647_022026-F.jpg",
+   "link": "https://meli.la/2SDFMXc",
+   "preco": 43.49,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/qQHtshiZjJQ",
+   "em": 1796315443584
+  },
   {
    "numero": 81,
    "titulo": "Smartphone Samsung Galaxy A17 8GB 256GB 50MP 6.7\"",
@@ -508,19 +521,6 @@
    "desconto": 58,
    "youtube": "https://youtube.com/shorts/2aZ1gLhhVq4",
    "em": 1795213840790
-  },
-  {
-   "numero": 41,
-   "titulo": "Balança Digital Alta Precisão até 10kg Cozinha Dieta Alimentos Super Precisa Nutrição Confeitaria",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztd-ml2ldsfn9r0g2a",
-   "link": "https://s.shopee.com.br/9AQJkZNn0E",
-   "preco": 16.9,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/H588gAt5A2g",
-   "em": 1795192229933
   }
  ]
 }

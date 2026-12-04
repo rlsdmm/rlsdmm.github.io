@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796337047150,
+ "atualizadoEm": 1796344241284,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 84,
+   "titulo": "Balança De Mão Digital Portátil P Bolsa Mala Peixe de Até 50kg CD08",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mad4t3a5qqofe3",
+   "link": "https://s.shopee.com.br/1gKfoU0i0o",
+   "preco": 15.99,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/jNGNoXK17Ag",
+   "em": 1796344240889
+  },
   {
    "numero": 83,
    "titulo": "Carrinho De Passeio Bebê Alça Reversível Fechamento Compacto Bandeja Removível 0-15kg YouTurn Maxi Baby",
@@ -508,19 +521,6 @@
    "desconto": 55,
    "youtube": "https://youtube.com/shorts/wN08U06-45Q",
    "em": 1795278628541
-  },
-  {
-   "numero": 43,
-   "titulo": "Marvel's Spider-Man 2 PS5",
-   "loja": "amazon",
-   "imagem": "https://m.media-amazon.com/images/I/81RfcW3Ml-L._AC_SL1500_.jpg",
-   "link": "https://www.amazon.com.br/dp/B0CHZ18WJW?tag=valeoclick0e-20",
-   "preco": 159.9,
-   "aPartirDe": false,
-   "precoAntes": 399.9,
-   "desconto": 60,
-   "youtube": "https://youtube.com/shorts/fMpZ-j7xn_Q",
-   "em": 1795221040764
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796430634633,
+ "atualizadoEm": 1796488239078,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 88,
+   "titulo": "Cama Elástica Pula-Pula Brinq Kids 1,4m Infantil Com Rede Segurança",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_781743-MLA97523774138_112025-F.jpg",
+   "link": "https://meli.la/1Z6MWZQ",
+   "preco": 233.91,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/lBFS2Ch2GLM",
+   "em": 1796488238665
+  },
   {
    "numero": 87,
    "titulo": "Utensílios Silicone Cozinha Antiaderente Fácil Limpeza Alta Resistência",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/5hPCervOKIw",
    "em": 1795386630130
-  },
-  {
-   "numero": 47,
-   "titulo": "Ração Seca Fórmula Natural Gatos Castrados Adultos Salmão 10 Kg",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_948000-MLA101823824285_122025-F.jpg",
-   "link": "https://meli.la/1QpzrmN",
-   "preco": 270.13,
-   "aPartirDe": false,
-   "precoAntes": 593,
-   "desconto": 54,
-   "youtube": "https://youtube.com/shorts/L1xkWhVYF3Y",
-   "em": 1795365026677
   }
  ]
 }

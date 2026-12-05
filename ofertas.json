@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796423452753,
+ "atualizadoEm": 1796430634633,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 87,
+   "titulo": "Utensílios Silicone Cozinha Antiaderente Fácil Limpeza Alta Resistência",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mneaqb9op8n481",
+   "link": "https://s.shopee.com.br/5VXPyPMdas",
+   "preco": 18.9,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/SzOYYDHq0cI",
+   "em": 1796430634089
+  },
   {
    "numero": 86,
    "titulo": "Kit 100 Bolas de Natal e Estrela ou Kit 50 Enfeite Árvore Mista Vermelha Dourada Fosca Glitter",
@@ -508,19 +521,6 @@
    "desconto": 54,
    "youtube": "https://youtube.com/shorts/L1xkWhVYF3Y",
    "em": 1795365026677
-  },
-  {
-   "numero": 46,
-   "titulo": "Fone de ouvido com fio com microfone cobre driver fone de ouvido esportivo baixo estéreo QKZ",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m22tzz0333dwae",
-   "link": "https://s.shopee.com.br/1W0voGQyzY",
-   "preco": 21.88,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/_E3TS8UoOcU",
-   "em": 1795307437191
   }
  ]
 }

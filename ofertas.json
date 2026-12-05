@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796488239078,
+ "atualizadoEm": 1796509852522,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 90,
+   "titulo": "Hoverboard Rmira 6.5\" com Bluetooth e Alto-falante de 500W",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_831182-MLA109513554512_042026-F.jpg",
+   "link": "https://meli.la/27V4fJ7",
+   "preco": 414.23,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/FC-ArM7b890",
+   "em": 1796509851921
+  },
   {
    "numero": 88,
    "titulo": "Cama Elástica Pula-Pula Brinq Kids 1,4m Infantil Com Rede Segurança",
@@ -508,19 +521,6 @@
    "desconto": 47,
    "youtube": "https://youtube.com/shorts/OHSjD-eE-A8",
    "em": 1795393839444
-  },
-  {
-   "numero": 48,
-   "titulo": "Perfume Masculino Premium Midnight Blue 100ml Original Árabe",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_639989-MLB106379373096_022026-F.jpg",
-   "link": "https://meli.la/1ntd2j8",
-   "preco": 70,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/5hPCervOKIw",
-   "em": 1795386630130
   }
  ]
 }

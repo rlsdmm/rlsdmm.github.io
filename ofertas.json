@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796517050217,
+ "atualizadoEm": 1796590844891,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 92,
+   "titulo": "Celular Samsung Galaxy S25 Fe 5g, 128gb, 8gb Ram, Câmera Tripla De 50+12+8, Tela Grande De 6.7 Jetblack",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_840870-MLA96785958150_112025-F.jpg",
+   "link": "https://meli.la/2fiBfDS",
+   "preco": 2699,
+   "aPartirDe": false,
+   "precoAntes": 4499,
+   "desconto": 40,
+   "youtube": "https://youtube.com/shorts/dwu7raEwU7s",
+   "em": 1796590844367
+  },
   {
    "numero": 91,
    "titulo": "Pano de Prato Atoalhado Atacado Laune Gourmet Kit com 5 peças cor Branco Desenho Sortidos Laune Haus",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/hih3C92B3hs",
    "em": 1795473019615
-  },
-  {
-   "numero": 50,
-   "titulo": "Celular Samsung Galaxy A37 5g 128gb, 6gb Ram, Câmera 50mp Lavanda",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_646657-MLA109665736110_042026-F.jpg",
-   "link": "https://meli.la/1NEXFzb",
-   "preco": 1599,
-   "aPartirDe": false,
-   "precoAntes": 3499,
-   "desconto": 54,
-   "youtube": "https://youtube.com/shorts/NasuNsrjZeo",
-   "em": 1795451454114
   }
  ]
 }

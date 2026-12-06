@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796590844891,
+ "atualizadoEm": 1796596238500,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 93,
+   "titulo": "Kit de Miçangas para Pulseiras, 12000 Para Fabricação Joias Pulseiras, kit de pulseira de elastico com Contas Coloridas, Pingentes e Acessórios, Caixa Organizadora 16x15x15cm presente para meninas",
+   "loja": "amazon",
+   "imagem": "https://m.media-amazon.com/images/I/81P2P1bOwPL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0FMJSRNB3?tag=valeoclick0e-20",
+   "preco": 134.45,
+   "aPartirDe": false,
+   "precoAntes": 199,
+   "desconto": 32,
+   "youtube": "https://youtube.com/shorts/jBHcoPV7FAI",
+   "em": 1796596237968
+  },
   {
    "numero": 92,
    "titulo": "Celular Samsung Galaxy S25 Fe 5g, 128gb, 8gb Ram, Câmera Tripla De 50+12+8, Tela Grande De 6.7 Jetblack",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/zYSeANgMa6U",
    "em": 1795480225724
-  },
-  {
-   "numero": 51,
-   "titulo": "Triciclo Infantil Elétrico Drift 6,5“-8“ 350W LED Bluetooth 3 Velocidades Kart Criança | Kit Proteção |Com amortecedores",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mq5lso3z280241",
-   "link": "https://s.shopee.com.br/1BO9GcvmRm",
-   "preco": 899,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/hih3C92B3hs",
-   "em": 1795473019615
   }
  ]
 }

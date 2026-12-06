@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796509852522,
+ "atualizadoEm": 1796517050217,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 91,
+   "titulo": "Pano de Prato Atoalhado Atacado Laune Gourmet Kit com 5 peças cor Branco Desenho Sortidos Laune Haus",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_632973-MLA118919233211_102026-F.jpg",
+   "link": "https://meli.la/2cLgZ7D",
+   "preco": 39,
+   "aPartirDe": false,
+   "precoAntes": 76.99,
+   "desconto": 49,
+   "youtube": "https://youtube.com/shorts/siQ4dFBkdho",
+   "em": 1796517049750
+  },
   {
    "numero": 90,
    "titulo": "Hoverboard Rmira 6.5\" com Bluetooth e Alto-falante de 500W",
@@ -508,19 +521,6 @@
    "desconto": 54,
    "youtube": "https://youtube.com/shorts/NasuNsrjZeo",
    "em": 1795451454114
-  },
-  {
-   "numero": 49,
-   "titulo": "Tênis Nike Air Max Alpha Trainer 6 Masculino",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_767770-MLB100876249417_122025-AB-tnis-nike-air-max-alpha-trainer-6-masculino.jpg",
-   "link": "https://meli.la/1cW3C5o",
-   "preco": 417.99,
-   "aPartirDe": false,
-   "precoAntes": 799.99,
-   "desconto": 47,
-   "youtube": "https://youtube.com/shorts/OHSjD-eE-A8",
-   "em": 1795393839444
   }
  ]
 }

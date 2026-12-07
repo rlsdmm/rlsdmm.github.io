@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796596238500,
+ "atualizadoEm": 1796603447389,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 94,
+   "titulo": "Kit 8 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Vedação Hermética Amobox",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_907967-MLA119566370280_112026-F.jpg",
+   "link": "https://meli.la/2xf5ve2",
+   "preco": 92.91,
+   "aPartirDe": false,
+   "precoAntes": 189.9,
+   "desconto": 51,
+   "youtube": "https://youtube.com/shorts/vfCcF2qJ8Ss",
+   "em": 1796603446987
+  },
   {
    "numero": 93,
    "titulo": "Kit de Miçangas para Pulseiras, 12000 Para Fabricação Joias Pulseiras, kit de pulseira de elastico com Contas Coloridas, Pingentes e Acessórios, Caixa Organizadora 16x15x15cm presente para meninas",
@@ -508,19 +521,6 @@
    "desconto": 60,
    "youtube": "https://youtube.com/shorts/gk0Tf15ckcg",
    "em": 1795537844492
-  },
-  {
-   "numero": 52,
-   "titulo": "Kit 6 Pares Meias Zhamaro Algodão Cano Médio Alto Atoalhada",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_717588-MLB116857889235_082026-AB-kit-6-pares-meias-zhamaro-algodo-cano-medio-alto-atoalhada.jpg",
-   "link": "https://meli.la/2N68Gda",
-   "preco": 44.99,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/zYSeANgMa6U",
-   "em": 1795480225724
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796603447389,
+ "atualizadoEm": 1796677241921,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 95,
+   "titulo": "Casa de Bonecas Barbie Glam, com Boneca",
+   "loja": "amazon",
+   "imagem": "https://m.media-amazon.com/images/I/61xrJAy0LKL._AC_SL1000_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0G43XWTPQ?tag=valeoclick0e-20",
+   "preco": 149.49,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/GK9QxVno8dw",
+   "em": 1796677241507
+  },
   {
    "numero": 94,
    "titulo": "Kit 8 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Vedação Hermética Amobox",
@@ -508,19 +521,6 @@
    "desconto": 59,
    "youtube": "https://youtube.com/shorts/O0pOMNIyH50",
    "em": 1795559459688
-  },
-  {
-   "numero": 53,
-   "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_783024-MLA110125232386_042026-F.jpg",
-   "link": "https://meli.la/1hQXEQX",
-   "preco": 1079,
-   "aPartirDe": false,
-   "precoAntes": 2707,
-   "desconto": 60,
-   "youtube": "https://youtube.com/shorts/gk0Tf15ckcg",
-   "em": 1795537844492
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796682647970,
+ "atualizadoEm": 1796763634972,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 98,
+   "titulo": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_983572-MLA99489106572_112025-F.jpg",
+   "link": "https://meli.la/244Rvvk",
+   "preco": 74.99,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/9hiDTOn7Sm0",
+   "em": 1796763634538
+  },
   {
    "numero": 96,
    "titulo": "Cascata Natal Com 8 Funções 400 Leds 10 Metros 110v Branco Quente Extensível Macho Fêmea A Prova D'agua Área Interna E Externo Para Casa E Apartamento Pisca Pisca Laruno",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/GXROrwqTlig",
    "em": 1795624230101
-  },
-  {
-   "numero": 55,
-   "titulo": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9\" - Bege",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_605303-MLA116320601976_092026-F.jpg",
-   "link": "https://meli.la/1oeAJ2Q",
-   "preco": 599,
-   "aPartirDe": false,
-   "precoAntes": 1299,
-   "desconto": 53,
-   "youtube": "https://youtube.com/shorts/eTC6woZmll8",
-   "em": 1795566624074
   }
  ]
 }

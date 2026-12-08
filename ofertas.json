@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796763634972,
+ "atualizadoEm": 1796769034049,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 99,
+   "titulo": "Mini Moto Elétrica Infantil Motinha Triciclo com Luz e Som Bateria 6v Recarregável",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-may67m7ifl3j79",
+   "link": "https://s.shopee.com.br/60TlKVjsTT",
+   "preco": 599.9,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": 54,
+   "youtube": "https://youtube.com/shorts/wZAp-uRDFhg",
+   "em": 1796769033496
+  },
   {
    "numero": 98,
    "titulo": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
@@ -508,19 +521,6 @@
    "desconto": 51,
    "youtube": "https://youtube.com/shorts/3w3YAKGnOek",
    "em": 1795645825700
-  },
-  {
-   "numero": 56,
-   "titulo": "KIT de Utensílios Para Cozinha em Silicone e Bambu 12 Peças",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0vlofzgnb8gc9",
-   "link": "https://s.shopee.com.br/5LDl1METvC",
-   "preco": 28.99,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/GXROrwqTlig",
-   "em": 1795624230101
   }
  ]
 }

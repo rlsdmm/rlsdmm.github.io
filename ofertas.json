@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796776240972,
+ "atualizadoEm": 1796850031980,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 101,
+   "titulo": "Bicicleta Infantil De Equilíbrio Sem Pedal Andador 4 Rodas Cor Rosa",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_853759-MLA99992154187_112025-F.jpg",
+   "link": "https://meli.la/2TwNWds",
+   "preco": 63.42,
+   "aPartirDe": false,
+   "precoAntes": 145.41,
+   "desconto": 56,
+   "youtube": "https://youtube.com/shorts/F5DoBDH8rgY",
+   "em": 1796850031438
+  },
   {
    "numero": 100,
    "titulo": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W",
@@ -508,19 +521,6 @@
    "desconto": 52,
    "youtube": "https://youtube.com/shorts/42rqtG55Co4",
    "em": 1795710648720
-  },
-  {
-   "numero": 58,
-   "titulo": "iPhone 16e (128 GB) - Preto - Distribuidor Autorizado",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_961264-MLA95713213402_102025-F.jpg",
-   "link": "https://meli.la/1a4kWNE",
-   "preco": 3098,
-   "aPartirDe": false,
-   "precoAntes": 5799,
-   "desconto": 46,
-   "youtube": "https://youtube.com/shorts/m4ZL_PwHh6g",
-   "em": 1795653023191
   }
  ]
 }

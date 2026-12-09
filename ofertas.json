@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796769034049,
+ "atualizadoEm": 1796776240972,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 100,
+   "titulo": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_948051-MLA119960877876_112026-F.jpg",
+   "link": "https://meli.la/1trPhZN",
+   "preco": 319.2,
+   "aPartirDe": false,
+   "precoAntes": 562.02,
+   "desconto": 43,
+   "youtube": "https://youtube.com/shorts/lW11xpNw9LQ",
+   "em": 1796776240300
+  },
   {
    "numero": 99,
    "titulo": "Mini Moto Elétrica Infantil Motinha Triciclo com Luz e Som Bateria 6v Recarregável",
@@ -508,19 +521,6 @@
    "desconto": 46,
    "youtube": "https://youtube.com/shorts/m4ZL_PwHh6g",
    "em": 1795653023191
-  },
-  {
-   "numero": 57,
-   "titulo": "Relógio Smartwatch Redmi Watch 5 Active Lite Xiaomi Preto Prateado",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_761997-MLA111392533251_052026-F.jpg",
-   "link": "https://meli.la/1i4bxEt",
-   "preco": 339.14,
-   "aPartirDe": false,
-   "precoAntes": 699.99,
-   "desconto": 51,
-   "youtube": "https://youtube.com/shorts/3w3YAKGnOek",
-   "em": 1795645825700
   }
  ]
 }

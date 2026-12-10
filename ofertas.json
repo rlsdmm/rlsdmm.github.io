@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796855422726,
+ "atualizadoEm": 1796862638520,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 103,
+   "titulo": "Kit Hidrabene Clareador Skincare Clareador Facial: Sabonete, Protetor 70 FPS e Sérum Multicorretivo",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mvoyqqp7u5tt80",
+   "link": "https://s.shopee.com.br/6VQ58fcXzo",
+   "preco": 71.16,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": 56,
+   "youtube": "https://youtube.com/shorts/zVIGgadN89g",
+   "em": 1796862637938
+  },
   {
    "numero": 102,
    "titulo": "Kit 2 Capinha Para Iphone Anti Impacto Transparente Tpu  Para IPhone 11 12 13 14 15 16 Pronto Entrega",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/BetsNTQRY6k",
    "em": 1795739446864
-  },
-  {
-   "numero": 60,
-   "titulo": "Liquidificador RI2244 Série 5000 Com Jarra Inquebrável Inox 1400W Capacidade Útil 2L Philips Walita",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_627428-MLA99989583243_112025-F.jpg",
-   "link": "https://meli.la/26oDrJK",
-   "preco": 199.49,
-   "aPartirDe": false,
-   "precoAntes": 450,
-   "desconto": 55,
-   "youtube": "https://youtube.com/shorts/R2o3tAIYxnY",
-   "em": 1795732254054
   }
  ]
 }

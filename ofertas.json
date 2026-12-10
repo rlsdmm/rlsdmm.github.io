@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796936433484,
+ "atualizadoEm": 1796941833266,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 105,
+   "titulo": "Capa Capinha Silicone Aveludada Premium PRETO BRANCO Para IPhone 13 XR/11/13/14/15//16/16Promax/plus",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6zhm0p6k1s18",
+   "link": "https://s.shopee.com.br/80Etr9PojE",
+   "preco": 10.99,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/aU3yapPGhMM",
+   "em": 1796941832851
+  },
   {
    "numero": 104,
    "titulo": "DIY Bloco De Construção De Natal Boneco De Neve Elk Papai Noel Modelo Micro Tijolo Árvore Decoração Crianças Brinquedo Presente",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/trPchSmwRSI",
    "em": 1795807839889
-  },
-  {
-   "numero": 62,
-   "titulo": "Borrifador Spray de Azeite 220ml em Vidro Óleo Vinagre Shoyu Pulverizador Air Fryer Cozinha Moderna",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-muf11hlp6c5eb6",
-   "link": "https://s.shopee.com.br/1qdvuTnuPU",
-   "preco": 12.9,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/C00tlxE-Nbw",
-   "em": 1795797031273
   }
  ]
 }

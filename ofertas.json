@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796941833266,
+ "atualizadoEm": 1796949045181,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 106,
+   "titulo": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela 1.5k Extreme Amoled 120hz, Ultrarresistente - Verde Claro",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_744638-MLA110475970297_042026-F.jpg",
+   "link": "https://meli.la/23nYd7M",
+   "preco": 1359,
+   "aPartirDe": false,
+   "precoAntes": 3299,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/gOTAmEuxZCE",
+   "em": 1796949044785
+  },
   {
    "numero": 105,
    "titulo": "Capa Capinha Silicone Aveludada Premium PRETO BRANCO Para IPhone 13 XR/11/13/14/15//16/16Promax/plus",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/eFX8SmGhWaI",
    "em": 1795818636968
-  },
-  {
-   "numero": 63,
-   "titulo": "Cafeteira Italiana Moka 12 Xícaras 600ml em Inox para Café Tipo Expresso",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82585-mvvzjtl000sl83",
-   "link": "https://s.shopee.com.br/9fMmyNSgpi",
-   "preco": 32.39,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/trPchSmwRSI",
-   "em": 1795807839889
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1796949045181,
+ "atualizadoEm": 1797022825534,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 107,
+   "titulo": "Carrinho Organizador De Aço Multiuso 3 Prateleiras Premium Rodízio 360º Cozinha Sala Banheiro Livros Decoração Moderna",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mvz32jhg658gea",
+   "link": "https://s.shopee.com.br/AAJQ200oUO",
+   "preco": 117.86,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/6E8QE5mvoEc",
+   "em": 1797022825107
+  },
   {
    "numero": 106,
    "titulo": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela 1.5k Extreme Amoled 120hz, Ultrarresistente - Verde Claro",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/rCrl9j67IJk",
    "em": 1795825834450
-  },
-  {
-   "numero": 64,
-   "titulo": "Kit 100 Forma de airfryer descartavel antiaderente de papel cozinha quadrado fritadeira cozimento",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mvhiu678rkea1f",
-   "link": "https://s.shopee.com.br/9KjwZkYHX7",
-   "preco": 16.98,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/eFX8SmGhWaI",
-   "em": 1795818636968
   }
  ]
 }

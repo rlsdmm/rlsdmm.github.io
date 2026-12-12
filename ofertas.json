@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797022825534,
+ "atualizadoEm": 1797109249394,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 108,
+   "titulo": "LEGO Set Icons 10330 McLaren MP4/4 e Ayrton Senna 693 peças",
+   "loja": "amazon",
+   "imagem": "https://m.media-amazon.com/images/I/81JnCaFLWkL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0CGY57KKM?tag=valeoclick0e-20",
+   "preco": 375.33,
+   "aPartirDe": false,
+   "precoAntes": 799.99,
+   "desconto": 53,
+   "youtube": "https://youtube.com/shorts/a10ZkUmcXTc",
+   "em": 1797109248956
+  },
   {
    "numero": 107,
    "titulo": "Carrinho Organizador De Aço Multiuso 3 Prateleiras Premium Rodízio 360º Cozinha Sala Banheiro Livros Decoração Moderna",
@@ -508,19 +521,6 @@
    "desconto": 56,
    "youtube": "https://youtube.com/shorts/WvcF8mY9X_U",
    "em": 1795883430646
-  },
-  {
-   "numero": 65,
-   "titulo": "Air Pro 4 Tws Fone De Ouvido Sem Fio Bluetooth 5.1Mini Fones Esportivos Para Android / Ios iphone",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwghsqx5css501",
-   "link": "https://s.shopee.com.br/4fy71BPen2",
-   "preco": 19.99,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/rCrl9j67IJk",
-   "em": 1795825834450
   }
  ]
 }

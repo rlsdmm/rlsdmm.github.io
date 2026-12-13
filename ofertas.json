@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797195644718,
+ "atualizadoEm": 1797201050328,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 112,
+   "titulo": "Câmera Digital Infantil Impressão Com Capa De Silicone + Usb Rosa",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_873930-MLB118105440453_092026-F.jpg",
+   "link": "https://meli.la/2664xZo",
+   "preco": 179.55,
+   "aPartirDe": false,
+   "precoAntes": 399,
+   "desconto": 55,
+   "youtube": "https://youtube.com/shorts/GEvVPiT3r7o",
+   "em": 1797201049897
+  },
   {
    "numero": 111,
    "titulo": "Guitarra E Microfone Infantil Instrumento Brinquedo Musical Cor Rosa Atentu",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/_2ZMEZ2H-DM",
    "em": 1795969850732
-  },
-  {
-   "numero": 69,
-   "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida, 2 Microfones",
-   "loja": "amazon",
-   "imagem": "https://m.media-amazon.com/images/I/61TNh5cVcsL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=valeoclick0e-20",
-   "preco": 166.99,
-   "aPartirDe": false,
-   "precoAntes": 299,
-   "desconto": 44,
-   "youtube": "https://youtube.com/shorts/jWw1MVmUve4",
-   "em": 1795912247901
   }
  ]
 }

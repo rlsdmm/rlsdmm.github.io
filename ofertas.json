@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797114654151,
+ "atualizadoEm": 1797121826261,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 110,
+   "titulo": "Patinete Infantil 3 Rodas Com Led Dobrável",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_757177-MLA121010418354_112026-F.jpg",
+   "link": "https://meli.la/1UHeqvB",
+   "preco": 34.71,
+   "aPartirDe": false,
+   "precoAntes": 78.99,
+   "desconto": 56,
+   "youtube": "https://youtube.com/shorts/izGwERi27HU",
+   "em": 1797121825719
+  },
   {
    "numero": 109,
    "titulo": "Pista De Carrinhos Brinquedo Infantil Corrida Lava Rápido Colorido",
@@ -508,19 +521,6 @@
    "desconto": 60,
    "youtube": "https://youtube.com/shorts/ecbMLqy5RTI",
    "em": 1795905029093
-  },
-  {
-   "numero": 67,
-   "titulo": "Kit 100 Bolas Natal + Estrela ou Kit 50 Enfeite Árvore Natalina Mista Vermelha Dourada Glitter Lisa",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ar-muvbeex50h6o62",
-   "link": "https://s.shopee.com.br/1qdvdxfFNt",
-   "preco": 64.9,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": 57,
-   "youtube": "https://youtube.com/shorts/Y0U3sleaN8c",
-   "em": 1795894224972
   }
  ]
 }

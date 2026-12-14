@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797201050328,
+ "atualizadoEm": 1797208245114,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 113,
+   "titulo": "Escova Elétrica de Limpeza 5 em 1 Sem Fio Recarregável Multiuso para Cozinha Banheiro Azulejo",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj98stjusbnq22",
+   "link": "https://s.shopee.com.br/3g6093WHSJ",
+   "preco": 31.6,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": 55,
+   "youtube": "https://youtube.com/shorts/Pultqw-gD1A",
+   "em": 1797208244693
+  },
   {
    "numero": 112,
    "titulo": "Câmera Digital Infantil Impressão Com Capa De Silicone + Usb Rosa",
@@ -508,19 +521,6 @@
    "desconto": 50,
    "youtube": "https://youtube.com/shorts/tjrzB_7Ucgw",
    "em": 1795980648132
-  },
-  {
-   "numero": 70,
-   "titulo": "Conversor Energia Starlink Mini 12v/24v Para 30v Veicular",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_903987-MLB109882404995_032026-F.jpg",
-   "link": "https://meli.la/2Yeb1pG",
-   "preco": 114.9,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/_2ZMEZ2H-DM",
-   "em": 1795969850732
   }
  ]
 }

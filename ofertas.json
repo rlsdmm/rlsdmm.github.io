@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797208245114,
+ "atualizadoEm": 1797294646803,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 114,
+   "titulo": "Kit 24 cores Pixel Beads, 2.6mm Com 14000pcs, Perler Berads, Hama Beads DIY Presentes para crianças Com Ferramentas",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mqdh4mwm7h1p15",
+   "link": "https://s.shopee.com.br/1Li6QhMX6e",
+   "preco": 10,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": 56,
+   "youtube": "https://youtube.com/shorts/-11nXUG-sQw",
+   "em": 1797294646343
+  },
   {
    "numero": 113,
    "titulo": "Escova Elétrica de Limpeza 5 em 1 Sem Fio Recarregável Multiuso para Cozinha Banheiro Azulejo",
@@ -508,19 +521,6 @@
    "desconto": 46,
    "youtube": "https://youtube.com/shorts/kqcuZ2xa_gk",
    "em": 1795991428572
-  },
-  {
-   "numero": 71,
-   "titulo": "Desengordurante Spray Potente Multiuso Cozinha Fogão e Air Fryer 300ml Super Dom",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mnk918w4fsw146",
-   "link": "https://s.shopee.com.br/1W17dgwRMn",
-   "preco": 15.99,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": 50,
-   "youtube": "https://youtube.com/shorts/tjrzB_7Ucgw",
-   "em": 1795980648132
   }
  ]
 }

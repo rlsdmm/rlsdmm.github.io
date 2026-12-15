@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797294646803,
+ "atualizadoEm": 1797368427474,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 115,
+   "titulo": "LEGO Editions Capacete do Charles Leclerc da Scuderia Ferrari HP 43014 | Conjuntos de Construção para Adolescentes, Anos 14+, Colecionável de F1, Decoração de Quarto, 886 Peças, Presente para Fãs",
+   "loja": "amazon",
+   "imagem": "https://m.media-amazon.com/images/I/81590SDZ+CL._AC_SL1500_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0FNXB6DWY?tag=valeoclick0e-20",
+   "preco": 398,
+   "aPartirDe": false,
+   "precoAntes": 799.99,
+   "desconto": 50,
+   "youtube": "https://youtube.com/shorts/wtM7pqTSU2M",
+   "em": 1797368427039
+  },
   {
    "numero": 114,
    "titulo": "Kit 24 cores Pixel Beads, 2.6mm Com 14000pcs, Perler Berads, Hama Beads DIY Presentes para crianças Com Ferramentas",
@@ -508,19 +521,6 @@
    "desconto": 52,
    "youtube": "https://youtube.com/shorts/UAt7KbbwyOA",
    "em": 1795998632663
-  },
-  {
-   "numero": 72,
-   "titulo": "Philco PAF15C Fritadeira Air Fryer Oven 15 Litros Revestimento Redstone Porta Removível Luz Interna 10 Funções Preta",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_752065-MLA111373483064_052026-F.jpg",
-   "link": "https://meli.la/2KqVv4H",
-   "preco": 441.91,
-   "aPartirDe": false,
-   "precoAntes": 827.14,
-   "desconto": 46,
-   "youtube": "https://youtube.com/shorts/kqcuZ2xa_gk",
-   "em": 1795991428572
   }
  ]
 }

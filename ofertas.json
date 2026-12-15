@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797368427474,
+ "atualizadoEm": 1797373833167,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 116,
+   "titulo": "Figura de Ação DC Premiere Superman™ 12\", Multicolor, Plástico, Mattel | Brinquedo de super-herói, fato clássico vermelho e azul com capa de tecido, design detalhado, JMD69",
+   "loja": "amazon",
+   "imagem": "https://m.media-amazon.com/images/I/51Cj84PLf6L._AC_SL1000_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0G43VVHFQ?tag=valeoclick0e-20",
+   "preco": 57.39,
+   "aPartirDe": false,
+   "precoAntes": 119.99,
+   "desconto": 52,
+   "youtube": "https://youtube.com/shorts/rEaEjm4-uRU",
+   "em": 1797373832435
+  },
   {
    "numero": 115,
    "titulo": "LEGO Editions Capacete do Charles Leclerc da Scuderia Ferrari HP 43014 | Conjuntos de Construção para Adolescentes, Anos 14+, Colecionável de F1, Decoração de Quarto, 886 Peças, Presente para Fãs",
@@ -508,19 +521,6 @@
    "desconto": 47,
    "youtube": "https://youtube.com/shorts/9tpJ35li2q4",
    "em": 1796056243993
-  },
-  {
-   "numero": 73,
-   "titulo": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_800527-MLA114603389639_072026-F.jpg",
-   "link": "https://meli.la/1dzNqBW",
-   "preco": 1799,
-   "aPartirDe": false,
-   "precoAntes": 3799,
-   "desconto": 52,
-   "youtube": "https://youtube.com/shorts/UAt7KbbwyOA",
-   "em": 1795998632663
   }
  ]
 }

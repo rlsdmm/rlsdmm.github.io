@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797381063055,
+ "atualizadoEm": 1797454826718,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 118,
+   "titulo": "Moto Elétrica Infantil Motinha Triciclo Passeio Brinquedo Cor Branco",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_696615-MLA121650945192_122026-F.jpg",
+   "link": "https://meli.la/1cpad2i",
+   "preco": 505.91,
+   "aPartirDe": false,
+   "precoAntes": 1290,
+   "desconto": 60,
+   "youtube": "https://youtube.com/shorts/o_yg0bvvOnk",
+   "em": 1797454826325
+  },
   {
    "numero": 117,
    "titulo": "Cachorro Robô Brinquedo Infantil Techpup Conect Brinq Não Aplicável Azul",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/9HlHVH7Yi08",
    "em": 1796077851040
-  },
-  {
-   "numero": 75,
-   "titulo": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_769268-MLB122211069577_112026-F.jpg",
-   "link": "https://meli.la/2i5MkRq",
-   "preco": 227.29,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/P4d3ZzyUswA",
-   "em": 1796067044406
   }
  ]
 }

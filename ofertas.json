@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797454826718,
+ "atualizadoEm": 1797460231922,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 119,
+   "titulo": "Berço Portátil Infantil Cercado Desmontável 2 Alturas Mosquiteiro Colchonete Até 15kg Lazy Maxi Baby",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_888998-MLA121095021444_122026-F.jpg",
+   "link": "https://meli.la/1xEVE4k",
+   "preco": 293.55,
+   "aPartirDe": false,
+   "precoAntes": 699.99,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/_0_4TAphgHc",
+   "em": 1797460231531
+  },
   {
    "numero": 118,
    "titulo": "Moto Elétrica Infantil Motinha Triciclo Passeio Brinquedo Cor Branco",
@@ -508,19 +521,6 @@
    "desconto": 44,
    "youtube": "https://youtube.com/shorts/AifEcOnzsmg",
    "em": 1796142635344
-  },
-  {
-   "numero": 76,
-   "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho Fêmea A Prova D'agua área interna e externa LARUNO",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_673765-MLA115824381458_092026-F.jpg",
-   "link": "https://meli.la/21TLQQE",
-   "preco": 61.65,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/9HlHVH7Yi08",
-   "em": 1796077851040
   }
  ]
 }

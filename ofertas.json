@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797541252347,
+ "atualizadoEm": 1797546651319,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 122,
+   "titulo": "Carrinho de Bebê Cosco Kids, Toffy, Preto Absoluto",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_963506-MLA99547392476_122025-F.jpg",
+   "link": "https://meli.la/1MMoucp",
+   "preco": 350.91,
+   "aPartirDe": false,
+   "precoAntes": 599,
+   "desconto": 41,
+   "youtube": "https://youtube.com/shorts/ztA-VmwKr-Y",
+   "em": 1797546650915
+  },
   {
    "numero": 121,
    "titulo": "LEGO Icons Ferrari F2004 e Michael Schumacher 11375; Carro de Fórmula 1 para montar; Inclui minifigura de Michael Schumacher; Modelo colecionável para fãs da Fórmula 1; Presente de Natal; 18+",
@@ -508,19 +521,6 @@
    "desconto": 39,
    "youtube": "https://youtube.com/shorts/uiqYRy3vH3U",
    "em": 1796229043168
-  },
-  {
-   "numero": 80,
-   "titulo": "Kit 6 Vasos Decorativos C/ Planta Artificial Enfeite Casa Nf Branco",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_716566-MLB94821498406_102025-F.jpg",
-   "link": "https://meli.la/1EJa8Hq",
-   "preco": 39.99,
-   "aPartirDe": false,
-   "precoAntes": 78.9,
-   "desconto": 49,
-   "youtube": "https://youtube.com/shorts/D_H2bOdY9e8",
-   "em": 1796171430451
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797467429188,
+ "atualizadoEm": 1797541252347,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 121,
+   "titulo": "LEGO Icons Ferrari F2004 e Michael Schumacher 11375; Carro de Fórmula 1 para montar; Inclui minifigura de Michael Schumacher; Modelo colecionável para fãs da Fórmula 1; Presente de Natal; 18+",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_759393-MLA120493000811_102026-F.jpg",
+   "link": "https://meli.la/1fra5rX",
+   "preco": 332.4,
+   "aPartirDe": false,
+   "precoAntes": 799.99,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/HZQzy6i5S14",
+   "em": 1797541251969
+  },
   {
    "numero": 120,
    "titulo": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto",
@@ -508,19 +521,6 @@
    "desconto": 49,
    "youtube": "https://youtube.com/shorts/D_H2bOdY9e8",
    "em": 1796171430451
-  },
-  {
-   "numero": 79,
-   "titulo": "Smartwatch NOVANTE Rosa com Alexa e Chamadas Bluetooth, Tela AMOLED de 1.85\" para Esporte",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_831284-MLA108176296704_032026-F.jpg",
-   "link": "https://meli.la/2E5htoT",
-   "preco": 183,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/wt5aJNh14vQ",
-   "em": 1796164255143
   }
  ]
 }

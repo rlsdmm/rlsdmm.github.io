@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797460231922,
+ "atualizadoEm": 1797467429188,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 120,
+   "titulo": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_759059-MLA99508283678_112025-F.jpg",
+   "link": "https://meli.la/158FMS9",
+   "preco": 359.91,
+   "aPartirDe": false,
+   "precoAntes": 899,
+   "desconto": 59,
+   "youtube": "https://youtube.com/shorts/UmBV1FzQUdA",
+   "em": 1797467428770
+  },
   {
    "numero": 119,
    "titulo": "Berço Portátil Infantil Cercado Desmontável 2 Alturas Mosquiteiro Colchonete Até 15kg Lazy Maxi Baby",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/wt5aJNh14vQ",
    "em": 1796164255143
-  },
-  {
-   "numero": 78,
-   "titulo": "Moto Elétrica Infantil Mini 3 Rodas Bivolt Marcha Frente Ré Motinha Triciclo Elétrico Maxi Toys",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g3-mf8j5509nkehd4",
-   "link": "https://s.shopee.com.br/8VAwMWV7kU",
-   "preco": 499.9,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": 44,
-   "youtube": "https://youtube.com/shorts/AifEcOnzsmg",
-   "em": 1796142635344
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797546651319,
+ "atualizadoEm": 1797553848420,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 123,
+   "titulo": "Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_948561-MLA99497292352_112025-F.jpg",
+   "link": "https://meli.la/1jggjjp",
+   "preco": 937.8,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/E3uAnKy_v0g",
+   "em": 1797553847987
+  },
   {
    "numero": 122,
    "titulo": "Carrinho de Bebê Cosco Kids, Toffy, Preto Absoluto",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/qQHtshiZjJQ",
    "em": 1796315443584
-  },
-  {
-   "numero": 81,
-   "titulo": "Smartphone Samsung Galaxy A17 8GB 256GB 50MP 6.7\"",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_781103-MLA99983064831_112025-F.jpg",
-   "link": "https://meli.la/22kyQ7f",
-   "preco": 1204,
-   "aPartirDe": false,
-   "precoAntes": 1999,
-   "desconto": 39,
-   "youtube": "https://youtube.com/shorts/uiqYRy3vH3U",
-   "em": 1796229043168
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797553848420,
+ "atualizadoEm": 1797886843344,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 124,
+   "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+   "link": "https://s.shopee.com.br/9V3zgIx4SG",
+   "preco": 28.99,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/50WRpLjA_G8",
+   "em": 1797886842953
+  },
   {
    "numero": 123,
    "titulo": "Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi",
@@ -508,19 +521,6 @@
    "desconto": 57,
    "youtube": "https://youtube.com/shorts/tFk__42BQLc",
    "em": 1796337046729
-  },
-  {
-   "numero": 82,
-   "titulo": "Patinete Infantil Dobrável 3 Rodas Luz Led Trixy Maxi Toys",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_964411-MLA107401455647_022026-F.jpg",
-   "link": "https://meli.la/2SDFMXc",
-   "preco": 43.49,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/qQHtshiZjJQ",
-   "em": 1796315443584
   }
  ]
 }

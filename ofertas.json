@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797973246005,
+ "atualizadoEm": 1797978643128,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 128,
+   "titulo": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_652104-MLA96195278152_102025-F.jpg",
+   "link": "https://meli.la/2fnsnBJ",
+   "preco": 507.3,
+   "aPartirDe": false,
+   "precoAntes": 899,
+   "desconto": 43,
+   "youtube": "https://youtube.com/shorts/VX-supmPJFM",
+   "em": 1797978642739
+  },
   {
    "numero": 127,
    "titulo": "Piscina Inflavel Retangular 2,60m Até 2330 Litros Piscina 260cm Grande Infantil Com Valvula de Drenagem Verão Calor Familia",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/SzOYYDHq0cI",
    "em": 1796430634089
-  },
-  {
-   "numero": 86,
-   "titulo": "Kit 100 Bolas de Natal e Estrela ou Kit 50 Enfeite Árvore Mista Vermelha Dourada Fosca Glitter",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258v-muigu8mn3fgh2a",
-   "link": "https://s.shopee.com.br/4B207r2wm2",
-   "preco": 64.9,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": 57,
-   "youtube": "https://youtube.com/shorts/s_tRKvKq9bc",
-   "em": 1796423450843
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797892250460,
+ "atualizadoEm": 1797899457089,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 126,
+   "titulo": "Notebook Acer Aspire Go 15 AG15-51P-59SM Intel Core I5 120U 8GB RAM 256GB SSD Linux 15.3\" IPS WUXGA 1920 x 1200",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_742870-MLA117084431609_092026-F.jpg",
+   "link": "https://meli.la/1ZDjSRj",
+   "preco": 2999,
+   "aPartirDe": false,
+   "precoAntes": 6099,
+   "desconto": 50,
+   "youtube": "https://youtube.com/shorts/Sb0sm_AQokE",
+   "em": 1797899456701
+  },
   {
    "numero": 125,
    "titulo": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/6G-g_SJsAwo",
    "em": 1796401827804
-  },
-  {
-   "numero": 84,
-   "titulo": "Balança De Mão Digital Portátil P Bolsa Mala Peixe de Até 50kg CD08",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mad4t3a5qqofe3",
-   "link": "https://s.shopee.com.br/1gKfoU0i0o",
-   "preco": 15.99,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/jNGNoXK17Ag",
-   "em": 1796344240889
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1797978643128,
+ "atualizadoEm": 1798059638928,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 130,
+   "titulo": "Pista De Carrinhos Construção Brinquedo Infantil 345 Peças Amarelo",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_797354-MLA119744998702_112026-F.jpg",
+   "link": "https://meli.la/1caYYpu",
+   "preco": 78.9,
+   "aPartirDe": false,
+   "precoAntes": 199.9,
+   "desconto": 60,
+   "youtube": "https://youtube.com/shorts/dfvHDTq2lBk",
+   "em": 1798059638485
+  },
   {
    "numero": 128,
    "titulo": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/lBFS2Ch2GLM",
    "em": 1796488238665
-  },
-  {
-   "numero": 87,
-   "titulo": "Utensílios Silicone Cozinha Antiaderente Fácil Limpeza Alta Resistência",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mneaqb9op8n481",
-   "link": "https://s.shopee.com.br/5VXPyPMdas",
-   "preco": 18.9,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/SzOYYDHq0cI",
-   "em": 1796430634089
   }
  ]
 }

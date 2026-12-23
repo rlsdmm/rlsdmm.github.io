@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798059638928,
+ "atualizadoEm": 1798065037806,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 131,
+   "titulo": "Guitarra E Microfone Infantil Instrumento Brinquedo Musical Cor Azul",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_719969-MLA99465165518_112025-F.jpg",
+   "link": "https://meli.la/1PCsELW",
+   "preco": 78.9,
+   "aPartirDe": false,
+   "precoAntes": 197.79,
+   "desconto": 60,
+   "youtube": "https://youtube.com/shorts/ajkmiWdYOY4",
+   "em": 1798065037380
+  },
   {
    "numero": 130,
    "titulo": "Pista De Carrinhos Construção Brinquedo Infantil 345 Peças Amarelo",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/FC-ArM7b890",
    "em": 1796509851921
-  },
-  {
-   "numero": 88,
-   "titulo": "Cama Elástica Pula-Pula Brinq Kids 1,4m Infantil Com Rede Segurança",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_781743-MLA97523774138_112025-F.jpg",
-   "link": "https://meli.la/1Z6MWZQ",
-   "preco": 233.91,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/lBFS2Ch2GLM",
-   "em": 1796488238665
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798065037806,
+ "atualizadoEm": 1798072242463,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 132,
+   "titulo": "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_793349-MLA91806774304_092025-F.jpg",
+   "link": "https://meli.la/1K5yCzy",
+   "preco": 872.1,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/pXptIHTe8bg",
+   "em": 1798072241968
+  },
   {
    "numero": 131,
    "titulo": "Guitarra E Microfone Infantil Instrumento Brinquedo Musical Cor Azul",
@@ -508,19 +521,6 @@
    "desconto": 49,
    "youtube": "https://youtube.com/shorts/siQ4dFBkdho",
    "em": 1796517049750
-  },
-  {
-   "numero": 90,
-   "titulo": "Hoverboard Rmira 6.5\" com Bluetooth e Alto-falante de 500W",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_831182-MLA109513554512_042026-F.jpg",
-   "link": "https://meli.la/27V4fJ7",
-   "preco": 414.23,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/FC-ArM7b890",
-   "em": 1796509851921
   }
  ]
 }

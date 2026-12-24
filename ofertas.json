@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798146029662,
+ "atualizadoEm": 1798151428692,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 134,
+   "titulo": "Ponto de acesso Wi-Fi 6 802.11 Ax 1,77 Gbps 2,4g GWN7660e",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_658440-MLA82946505321_032025-F.jpg",
+   "link": "https://meli.la/2sD7YBY",
+   "preco": 422.88,
+   "aPartirDe": false,
+   "precoAntes": 990,
+   "desconto": 57,
+   "youtube": "https://youtube.com/shorts/BOC2RT4I6OE",
+   "em": 1798151428268
+  },
   {
    "numero": 133,
    "titulo": "Cooktop De Indução 2 Bocas Preto Com Trava De Segurança Painel Touch Screen",
@@ -508,19 +521,6 @@
    "desconto": 32,
    "youtube": "https://youtube.com/shorts/jBHcoPV7FAI",
    "em": 1796596237968
-  },
-  {
-   "numero": 92,
-   "titulo": "Celular Samsung Galaxy S25 Fe 5g, 128gb, 8gb Ram, Câmera Tripla De 50+12+8, Tela Grande De 6.7 Jetblack",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_840870-MLA96785958150_112025-F.jpg",
-   "link": "https://meli.la/2fiBfDS",
-   "preco": 2699,
-   "aPartirDe": false,
-   "precoAntes": 4499,
-   "desconto": 40,
-   "youtube": "https://youtube.com/shorts/dwu7raEwU7s",
-   "em": 1796590844367
   }
  ]
 }

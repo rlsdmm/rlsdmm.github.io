@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798072242463,
+ "atualizadoEm": 1798146029662,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 133,
+   "titulo": "Cooktop De Indução 2 Bocas Preto Com Trava De Segurança Painel Touch Screen",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_672837-MLA99932155007_112025-F.jpg",
+   "link": "https://meli.la/2VMjBVR",
+   "preco": 349.99,
+   "aPartirDe": false,
+   "precoAntes": 749.9,
+   "desconto": 53,
+   "youtube": "https://youtube.com/shorts/PcEIlNmq5VY",
+   "em": 1798146029254
+  },
   {
    "numero": 132,
    "titulo": "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege",
@@ -508,19 +521,6 @@
    "desconto": 40,
    "youtube": "https://youtube.com/shorts/dwu7raEwU7s",
    "em": 1796590844367
-  },
-  {
-   "numero": 91,
-   "titulo": "Pano de Prato Atoalhado Atacado Laune Gourmet Kit com 5 peças cor Branco Desenho Sortidos Laune Haus",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_632973-MLA118919233211_102026-F.jpg",
-   "link": "https://meli.la/2cLgZ7D",
-   "preco": 39,
-   "aPartirDe": false,
-   "precoAntes": 76.99,
-   "desconto": 49,
-   "youtube": "https://youtube.com/shorts/siQ4dFBkdho",
-   "em": 1796517049750
   }
  ]
 }

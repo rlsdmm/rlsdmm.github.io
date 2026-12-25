@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798151428692,
+ "atualizadoEm": 1798158631461,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 135,
+   "titulo": "Parafusadeira e Furadeira Inova 21V de Impacto Sem Fio com 2 Baterias e Maleta",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_914105-MLA110995470274_052026-F.jpg",
+   "link": "https://meli.la/1pvtMKc",
+   "preco": 115.88,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/oGIZ3BWRA2A",
+   "em": 1798158630951
+  },
   {
    "numero": 134,
    "titulo": "Ponto de acesso Wi-Fi 6 802.11 Ax 1,77 Gbps 2,4g GWN7660e",
@@ -508,19 +521,6 @@
    "desconto": 51,
    "youtube": "https://youtube.com/shorts/vfCcF2qJ8Ss",
    "em": 1796603446987
-  },
-  {
-   "numero": 93,
-   "titulo": "Kit de Miçangas para Pulseiras, 12000 Para Fabricação Joias Pulseiras, kit de pulseira de elastico com Contas Coloridas, Pingentes e Acessórios, Caixa Organizadora 16x15x15cm presente para meninas",
-   "loja": "amazon",
-   "imagem": "https://m.media-amazon.com/images/I/81P2P1bOwPL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.com.br/dp/B0FMJSRNB3?tag=valeoclick0e-20",
-   "preco": 134.45,
-   "aPartirDe": false,
-   "precoAntes": 199,
-   "desconto": 32,
-   "youtube": "https://youtube.com/shorts/jBHcoPV7FAI",
-   "em": 1796596237968
   }
  ]
 }

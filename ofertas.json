@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798158631461,
+ "atualizadoEm": 1798232443837,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 136,
+   "titulo": "KIT BOLINHA NATAL COMPLETO COM 101 ITENS DOURADA VERMELHA ÁRVORE NATA OU KIT 50 BOLINHASLINA DECORAÇÃO PONTEIRA GRANDE",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mvqfcosd4r9f17",
+   "link": "https://s.shopee.com.br/1BOy6nuZz0",
+   "preco": 69.98,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/sogMpNmB-nI",
+   "em": 1798232443435
+  },
   {
    "numero": 135,
    "titulo": "Parafusadeira e Furadeira Inova 21V de Impacto Sem Fio com 2 Baterias e Maleta",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/GK9QxVno8dw",
    "em": 1796677241507
-  },
-  {
-   "numero": 94,
-   "titulo": "Kit 8 Potes Herméticos Mantimentos Quadrado Cozinha Tampa Vedação Hermética Amobox",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_907967-MLA119566370280_112026-F.jpg",
-   "link": "https://meli.la/2xf5ve2",
-   "preco": 92.91,
-   "aPartirDe": false,
-   "precoAntes": 189.9,
-   "desconto": 51,
-   "youtube": "https://youtube.com/shorts/vfCcF2qJ8Ss",
-   "em": 1796603446987
   }
  ]
 }

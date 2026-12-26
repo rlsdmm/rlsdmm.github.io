@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798318846941,
+ "atualizadoEm": 1798324245771,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 140,
+   "titulo": "Batedeira Planetária, Mondial, 700W - BP-03-P",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_728880-MLA99495345066_112025-F.jpg",
+   "link": "https://meli.la/1T7zTpS",
+   "preco": 273.96,
+   "aPartirDe": false,
+   "precoAntes": 489.9,
+   "desconto": 44,
+   "youtube": "https://youtube.com/shorts/xobzaDyIjbo",
+   "em": 1798324245370
+  },
   {
    "numero": 139,
    "titulo": "Pistola Fixação Finca Pino Grampeador E Pregador Para Concreto Aço Drywal Gesso Parede Com Maleta Com Acessorios E Oculos Epi",
@@ -508,19 +521,6 @@
    "desconto": 43,
    "youtube": "https://youtube.com/shorts/lW11xpNw9LQ",
    "em": 1796776240300
-  },
-  {
-   "numero": 99,
-   "titulo": "Mini Moto Elétrica Infantil Motinha Triciclo com Luz e Som Bateria 6v Recarregável",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-may67m7ifl3j79",
-   "link": "https://s.shopee.com.br/60TlKVjsTT",
-   "preco": 599.9,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": 54,
-   "youtube": "https://youtube.com/shorts/wZAp-uRDFhg",
-   "em": 1796769033496
   }
  ]
 }

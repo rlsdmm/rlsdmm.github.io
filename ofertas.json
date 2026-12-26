@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798237852231,
+ "atualizadoEm": 1798245025817,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 138,
+   "titulo": "MAGNÉSIO TREONATO - Fórmula com Máxima Concentração e Biodisponibilidade - 60 Cápsulas",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_944450-MLA113478417300_072026-F.jpg",
+   "link": "https://meli.la/2aV3fq8",
+   "preco": 47.99,
+   "aPartirDe": false,
+   "precoAntes": 91.77,
+   "desconto": 47,
+   "youtube": "https://youtube.com/shorts/J8eDbJWH0Qo",
+   "em": 1798245025381
+  },
   {
    "numero": 137,
    "titulo": "Kit 2 Silicones Transparente Acético Vedação 256g Tekbond",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/9hiDTOn7Sm0",
    "em": 1796763634538
-  },
-  {
-   "numero": 96,
-   "titulo": "Cascata Natal Com 8 Funções 400 Leds 10 Metros 110v Branco Quente Extensível Macho Fêmea A Prova D'agua Área Interna E Externo Para Casa E Apartamento Pisca Pisca Laruno",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_820930-MLA117133373939_092026-F.jpg",
-   "link": "https://meli.la/2ndFZx8",
-   "preco": 59.9,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/dNi9gX805UY",
-   "em": 1796682647341
   }
  ]
 }

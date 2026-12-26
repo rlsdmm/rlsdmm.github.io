@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798245025817,
+ "atualizadoEm": 1798318846941,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 139,
+   "titulo": "Pistola Fixação Finca Pino Grampeador E Pregador Para Concreto Aço Drywal Gesso Parede Com Maleta Com Acessorios E Oculos Epi",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_900397-MLA124099579569_122026-F.jpg",
+   "link": "https://meli.la/2rDs8VP",
+   "preco": 53.99,
+   "aPartirDe": false,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/tXr2ftEu7vc",
+   "em": 1798318846547
+  },
   {
    "numero": 138,
    "titulo": "MAGNÉSIO TREONATO - Fórmula com Máxima Concentração e Biodisponibilidade - 60 Cápsulas",
@@ -508,19 +521,6 @@
    "desconto": 54,
    "youtube": "https://youtube.com/shorts/wZAp-uRDFhg",
    "em": 1796769033496
-  },
-  {
-   "numero": 98,
-   "titulo": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_983572-MLA99489106572_112025-F.jpg",
-   "link": "https://meli.la/244Rvvk",
-   "preco": 74.99,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/9hiDTOn7Sm0",
-   "em": 1796763634538
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798324245771,
+ "atualizadoEm": 1798331443673,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 141,
+   "titulo": "Stanley Copo Térmico 3 em 1 com Tampa e Canudo Rose Quartz 296ml",
+   "loja": "amazon",
+   "imagem": "https://m.media-amazon.com/images/I/415DNz1i8ZL._AC_SL1100_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0F5YVHTWG?tag=valeoclick0e-20",
+   "preco": 98.54,
+   "aPartirDe": false,
+   "precoAntes": 219,
+   "desconto": 55,
+   "youtube": "https://youtube.com/shorts/6NQVXJmK5dU",
+   "em": 1798331443195
+  },
   {
    "numero": 140,
    "titulo": "Batedeira Planetária, Mondial, 700W - BP-03-P",
@@ -508,19 +521,6 @@
    "desconto": 56,
    "youtube": "https://youtube.com/shorts/F5DoBDH8rgY",
    "em": 1796850031438
-  },
-  {
-   "numero": 100,
-   "titulo": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_948051-MLA119960877876_112026-F.jpg",
-   "link": "https://meli.la/1trPhZN",
-   "preco": 319.2,
-   "aPartirDe": false,
-   "precoAntes": 562.02,
-   "desconto": 43,
-   "youtube": "https://youtube.com/shorts/lW11xpNw9LQ",
-   "em": 1796776240300
   }
  ]
 }

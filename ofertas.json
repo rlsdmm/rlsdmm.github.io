@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798417861125,
+ "atualizadoEm": 1798491634223,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 145,
+   "titulo": "Aparelho Medidor de Pressão Arterial Aferidor Monitor Digital Uso Doméstico Automático Residencial Pressão De Braço Braçadeira Pulso Manguito Ajustável Memória Leitura Adultos Crianças Portátil Nixzen",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_751463-MLA115785632275_082026-F.jpg",
+   "link": "https://meli.la/2MpF4q5",
+   "preco": 40.9,
+   "aPartirDe": false,
+   "precoAntes": 79.9,
+   "desconto": 48,
+   "youtube": "https://youtube.com/shorts/v60vpfouLDM",
+   "em": 1798491633827
+  },
   {
    "numero": 144,
    "titulo": "Sacos A Vácuo Kit 10 Unidades - Viagem Mala Avião Embalagem Com Bomba Reutilizável Viagem Organização (2x - 70x110) (3x - 60x80) (5x - 50x60) Roupa Casaco Organizadores Edredom Pequeno Médio E Grande",
@@ -508,19 +521,6 @@
    "desconto": 58,
    "youtube": "https://youtube.com/shorts/aU3yapPGhMM",
    "em": 1796941832851
-  },
-  {
-   "numero": 104,
-   "titulo": "DIY Bloco De Construção De Natal Boneco De Neve Elk Papai Noel Modelo Micro Tijolo Árvore Decoração Crianças Brinquedo Presente",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw5-m13xxmtujkr2bd",
-   "link": "https://s.shopee.com.br/3B9e6Hdl1E",
-   "preco": 6.59,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": null,
-   "youtube": "https://youtube.com/shorts/9L23Ex4QxSE",
-   "em": 1796936433069
   }
  ]
 }

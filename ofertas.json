@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798410641814,
+ "atualizadoEm": 1798417861125,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 144,
+   "titulo": "Sacos A Vácuo Kit 10 Unidades - Viagem Mala Avião Embalagem Com Bomba Reutilizável Viagem Organização (2x - 70x110) (3x - 60x80) (5x - 50x60) Roupa Casaco Organizadores Edredom Pequeno Médio E Grande",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_643292-MLA121720239350_122026-F.jpg",
+   "link": "https://meli.la/1ZgqkVU",
+   "preco": 35.91,
+   "aPartirDe": false,
+   "precoAntes": 85.9,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/VVPsxO1KW-w",
+   "em": 1798417860642
+  },
   {
    "numero": 143,
    "titulo": "Andador Infantil Empurrador Atividade Musical Bebê Didático Cor Branco",
@@ -508,19 +521,6 @@
    "desconto": null,
    "youtube": "https://youtube.com/shorts/9L23Ex4QxSE",
    "em": 1796936433069
-  },
-  {
-   "numero": 103,
-   "titulo": "Kit Hidrabene Clareador Skincare Clareador Facial: Sabonete, Protetor 70 FPS e Sérum Multicorretivo",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mvoyqqp7u5tt80",
-   "link": "https://s.shopee.com.br/6VQ58fcXzo",
-   "preco": 71.16,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": 56,
-   "youtube": "https://youtube.com/shorts/zVIGgadN89g",
-   "em": 1796862637938
   }
  ]
 }

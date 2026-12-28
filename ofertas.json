@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798491634223,
+ "atualizadoEm": 1798497025658,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 146,
+   "titulo": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler APENAS 110V Jimmystore",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra3j-mblwmvx5pq1o34",
+   "link": "https://s.shopee.com.br/1D52VM9fv",
+   "preco": 39.99,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": null,
+   "youtube": "https://youtube.com/shorts/s9PRJGAYVcw",
+   "em": 1798497025181
+  },
   {
    "numero": 145,
    "titulo": "Aparelho Medidor de Pressão Arterial Aferidor Monitor Digital Uso Doméstico Automático Residencial Pressão De Braço Braçadeira Pulso Manguito Ajustável Memória Leitura Adultos Crianças Portátil Nixzen",
@@ -508,19 +521,6 @@
    "desconto": 58,
    "youtube": "https://youtube.com/shorts/gOTAmEuxZCE",
    "em": 1796949044785
-  },
-  {
-   "numero": 105,
-   "titulo": "Capa Capinha Silicone Aveludada Premium PRETO BRANCO Para IPhone 13 XR/11/13/14/15//16/16Promax/plus",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6zhm0p6k1s18",
-   "link": "https://s.shopee.com.br/80Etr9PojE",
-   "preco": 10.99,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": 58,
-   "youtube": "https://youtube.com/shorts/aU3yapPGhMM",
-   "em": 1796941832851
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798504236231,
+ "atualizadoEm": 1798578039514,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 148,
+   "titulo": "Bermuda Masculina Slim Fit De Poliamida Esportiva Fitness",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_991440-MLB116127093521_082026-AB-bermuda-masculina-slim-fit-de-poliamida-esportiva-fitness.jpg",
+   "link": "https://meli.la/1ZQoCPw",
+   "preco": 34.99,
+   "aPartirDe": false,
+   "precoAntes": 59.9,
+   "desconto": 41,
+   "youtube": "https://youtube.com/shorts/q1Doz3iGWxA",
+   "em": 1798578039076
+  },
   {
    "numero": 147,
    "titulo": "Máquina De Solda Inversora Aitoolzo Mig/mag/tig/mma Bivolt Vermelho",
@@ -508,19 +521,6 @@
    "desconto": 53,
    "youtube": "https://youtube.com/shorts/a10ZkUmcXTc",
    "em": 1797109248956
-  },
-  {
-   "numero": 107,
-   "titulo": "Carrinho Organizador De Aço Multiuso 3 Prateleiras Premium Rodízio 360º Cozinha Sala Banheiro Livros Decoração Moderna",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mvz32jhg658gea",
-   "link": "https://s.shopee.com.br/AAJQ200oUO",
-   "preco": 117.86,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": 58,
-   "youtube": "https://youtube.com/shorts/6E8QE5mvoEc",
-   "em": 1797022825107
   }
  ]
 }

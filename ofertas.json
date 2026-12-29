@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798497025658,
+ "atualizadoEm": 1798504236231,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 147,
+   "titulo": "Máquina De Solda Inversora Aitoolzo Mig/mag/tig/mma Bivolt Vermelho",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_866786-MLA116473074539_082026-F.jpg",
+   "link": "https://meli.la/2tBmJJY",
+   "preco": 587.59,
+   "aPartirDe": false,
+   "precoAntes": 1488,
+   "desconto": 60,
+   "youtube": "https://youtube.com/shorts/SaQEAOnBuiI",
+   "em": 1798504235829
+  },
   {
    "numero": 146,
    "titulo": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler APENAS 110V Jimmystore",
@@ -508,19 +521,6 @@
    "desconto": 58,
    "youtube": "https://youtube.com/shorts/6E8QE5mvoEc",
    "em": 1797022825107
-  },
-  {
-   "numero": 106,
-   "titulo": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela 1.5k Extreme Amoled 120hz, Ultrarresistente - Verde Claro",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_744638-MLA110475970297_042026-F.jpg",
-   "link": "https://meli.la/23nYd7M",
-   "preco": 1359,
-   "aPartirDe": false,
-   "precoAntes": 3299,
-   "desconto": 58,
-   "youtube": "https://youtube.com/shorts/gOTAmEuxZCE",
-   "em": 1796949044785
   }
  ]
 }

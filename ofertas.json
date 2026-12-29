@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798578039514,
+ "atualizadoEm": 1798583440842,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 149,
+   "titulo": "Kit 8 Potes Hermético Starhouse Mantimentos Quadrado Cozinha Super Vedação Lavável Livre De Bpa Transparente",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_670369-MLA117584905813_092026-F.jpg",
+   "link": "https://meli.la/1RtRWGw",
+   "preco": 58.19,
+   "aPartirDe": false,
+   "precoAntes": 110,
+   "desconto": 47,
+   "youtube": "https://youtube.com/shorts/40wlpDfLdjE",
+   "em": 1798583440394
+  },
   {
    "numero": 148,
    "titulo": "Bermuda Masculina Slim Fit De Poliamida Esportiva Fitness",
@@ -508,19 +521,6 @@
    "desconto": 60,
    "youtube": "https://youtube.com/shorts/LOgmBMh5Qss",
    "em": 1797114653737
-  },
-  {
-   "numero": 108,
-   "titulo": "LEGO Set Icons 10330 McLaren MP4/4 e Ayrton Senna 693 peças",
-   "loja": "amazon",
-   "imagem": "https://m.media-amazon.com/images/I/81JnCaFLWkL._AC_SL1500_.jpg",
-   "link": "https://www.amazon.com.br/dp/B0CGY57KKM?tag=valeoclick0e-20",
-   "preco": 375.33,
-   "aPartirDe": false,
-   "precoAntes": 799.99,
-   "desconto": 53,
-   "youtube": "https://youtube.com/shorts/a10ZkUmcXTc",
-   "em": 1797109248956
   }
  ]
 }

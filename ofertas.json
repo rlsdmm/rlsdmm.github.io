@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798583440842,
+ "atualizadoEm": 1798590642854,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 150,
+   "titulo": "Moto G47 5g 256 Gb E 4 Ram Dual Sim Grafite",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_949368-MLA110045509620_042026-F.jpg",
+   "link": "https://meli.la/1nnmPq6",
+   "preco": 1369,
+   "aPartirDe": false,
+   "precoAntes": 3099,
+   "desconto": 55,
+   "youtube": "https://youtube.com/shorts/PPxTQ1qgWLg",
+   "em": 1798590642430
+  },
   {
    "numero": 149,
    "titulo": "Kit 8 Potes Hermético Starhouse Mantimentos Quadrado Cozinha Super Vedação Lavável Livre De Bpa Transparente",
@@ -508,19 +521,6 @@
    "desconto": 56,
    "youtube": "https://youtube.com/shorts/izGwERi27HU",
    "em": 1797121825719
-  },
-  {
-   "numero": 109,
-   "titulo": "Pista De Carrinhos Brinquedo Infantil Corrida Lava Rápido Colorido",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_734274-MLA118802428017_102026-F.jpg",
-   "link": "https://meli.la/1BcQ2ue",
-   "preco": 54.9,
-   "aPartirDe": false,
-   "precoAntes": 139.9,
-   "desconto": 60,
-   "youtube": "https://youtube.com/shorts/LOgmBMh5Qss",
-   "em": 1797114653737
   }
  ]
 }

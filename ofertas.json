@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798664433943,
+ "atualizadoEm": 1798669827043,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 152,
+   "titulo": "Organizador de Pia 3 em 1 em Aço Inox com Dispensador de Detergente e Suporte para Esponja",
+   "loja": "shopee",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mogwgauyccg0df",
+   "link": "https://s.shopee.com.br/5frUycPTnj",
+   "preco": 28,
+   "aPartirDe": true,
+   "precoAntes": null,
+   "desconto": 57,
+   "youtube": "https://youtube.com/shorts/XQQ8fVFxU_M",
+   "em": 1798669826628
+  },
   {
    "numero": 151,
    "titulo": "Kit 4 Rodinhas Para Moveis Pesados Rodízio Roda Grande Reforçada Com Trava Dupla Placa Superior Giratória E Fixo 4 Polegadas 100mm Material Pvc Ideal Para Moveis, Carrinhos, Bancadas Cor Laranja Rrj",
@@ -508,19 +521,6 @@
    "desconto": 55,
    "youtube": "https://youtube.com/shorts/GEvVPiT3r7o",
    "em": 1797201049897
-  },
-  {
-   "numero": 111,
-   "titulo": "Guitarra E Microfone Infantil Instrumento Brinquedo Musical Cor Rosa Atentu",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_730827-MLA99450704588_112025-F.jpg",
-   "link": "https://meli.la/1wPAFxy",
-   "preco": 78.9,
-   "aPartirDe": false,
-   "precoAntes": 197.79,
-   "desconto": 60,
-   "youtube": "https://youtube.com/shorts/xwJTzr69VQw",
-   "em": 1797195644308
   }
  ]
 }

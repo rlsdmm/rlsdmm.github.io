@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798590642854,
+ "atualizadoEm": 1798664433943,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 151,
+   "titulo": "Kit 4 Rodinhas Para Moveis Pesados Rodízio Roda Grande Reforçada Com Trava Dupla Placa Superior Giratória E Fixo 4 Polegadas 100mm Material Pvc Ideal Para Moveis, Carrinhos, Bancadas Cor Laranja Rrj",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_843935-MLA112761271982_062026-F.jpg",
+   "link": "https://meli.la/14No3B1",
+   "preco": 77.92,
+   "aPartirDe": false,
+   "precoAntes": 189.99,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/UxIGSLfQlt0",
+   "em": 1798664433536
+  },
   {
    "numero": 150,
    "titulo": "Moto G47 5g 256 Gb E 4 Ram Dual Sim Grafite",
@@ -508,19 +521,6 @@
    "desconto": 60,
    "youtube": "https://youtube.com/shorts/xwJTzr69VQw",
    "em": 1797195644308
-  },
-  {
-   "numero": 110,
-   "titulo": "Patinete Infantil 3 Rodas Com Led Dobrável",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_757177-MLA121010418354_112026-F.jpg",
-   "link": "https://meli.la/1UHeqvB",
-   "preco": 34.71,
-   "aPartirDe": false,
-   "precoAntes": 78.99,
-   "desconto": 56,
-   "youtube": "https://youtube.com/shorts/izGwERi27HU",
-   "em": 1797121825719
   }
  ]
 }

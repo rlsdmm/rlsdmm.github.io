@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798750853719,
+ "atualizadoEm": 1798756254551,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 155,
+   "titulo": "Liquidificador Série 5000 Ri2242 3L Preto Philips Walita",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_619438-MLA99974414129_112025-F.jpg",
+   "link": "https://meli.la/21R3im4",
+   "preco": 255,
+   "aPartirDe": false,
+   "precoAntes": 616.9,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/GXMmaB90sGw",
+   "em": 1798756254138
+  },
   {
    "numero": 154,
    "titulo": "Monitor LG UltraWide - Tela IPS de 29\", 21:9, HDR10, sRGB 99%, 100Hz, Preto- 29WQ500B",
@@ -508,19 +521,6 @@
    "desconto": 50,
    "youtube": "https://youtube.com/shorts/wtM7pqTSU2M",
    "em": 1797368427039
-  },
-  {
-   "numero": 114,
-   "titulo": "Kit 24 cores Pixel Beads, 2.6mm Com 14000pcs, Perler Berads, Hama Beads DIY Presentes para crianças Com Ferramentas",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mqdh4mwm7h1p15",
-   "link": "https://s.shopee.com.br/1Li6QhMX6e",
-   "preco": 10,
-   "aPartirDe": true,
-   "precoAntes": null,
-   "desconto": 56,
-   "youtube": "https://youtube.com/shorts/-11nXUG-sQw",
-   "em": 1797294646343
   }
  ]
 }

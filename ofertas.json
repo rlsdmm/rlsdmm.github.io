@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798677035040,
+ "atualizadoEm": 1798750853719,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 154,
+   "titulo": "Monitor LG UltraWide - Tela IPS de 29\", 21:9, HDR10, sRGB 99%, 100Hz, Preto- 29WQ500B",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_863773-MLA96861169915_102025-F.jpg",
+   "link": "https://meli.la/2GQomju",
+   "preco": 919.08,
+   "aPartirDe": false,
+   "precoAntes": 1549,
+   "desconto": 40,
+   "youtube": "https://youtube.com/shorts/cnfERbsuoFg",
+   "em": 1798750853268
+  },
   {
    "numero": 153,
    "titulo": "L'Oréal Paris Revitalift Hialurônico Creme Facial Noturno 49g – Loreal Hidratação 24h e Redução de Linhas de Expressão",
@@ -508,19 +521,6 @@
    "desconto": 56,
    "youtube": "https://youtube.com/shorts/-11nXUG-sQw",
    "em": 1797294646343
-  },
-  {
-   "numero": 113,
-   "titulo": "Escova Elétrica de Limpeza 5 em 1 Sem Fio Recarregável Multiuso para Cozinha Banheiro Azulejo",
-   "loja": "shopee",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj98stjusbnq22",
-   "link": "https://s.shopee.com.br/3g6093WHSJ",
-   "preco": 31.6,
-   "aPartirDe": false,
-   "precoAntes": null,
-   "desconto": 55,
-   "youtube": "https://youtube.com/shorts/Pultqw-gD1A",
-   "em": 1797208244693
   }
  ]
 }

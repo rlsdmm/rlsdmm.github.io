@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798669827043,
+ "atualizadoEm": 1798677035040,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 153,
+   "titulo": "L'Oréal Paris Revitalift Hialurônico Creme Facial Noturno 49g – Loreal Hidratação 24h e Redução de Linhas de Expressão",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_748299-MLA79987683469_102024-F.jpg",
+   "link": "https://meli.la/1QGjhcR",
+   "preco": 45.32,
+   "aPartirDe": false,
+   "precoAntes": 85.96,
+   "desconto": 47,
+   "youtube": "https://youtube.com/shorts/S9_5YrzLcSs",
+   "em": 1798677034611
+  },
   {
    "numero": 152,
    "titulo": "Organizador de Pia 3 em 1 em Aço Inox com Dispensador de Detergente e Suporte para Esponja",
@@ -508,19 +521,6 @@
    "desconto": 55,
    "youtube": "https://youtube.com/shorts/Pultqw-gD1A",
    "em": 1797208244693
-  },
-  {
-   "numero": 112,
-   "titulo": "Câmera Digital Infantil Impressão Com Capa De Silicone + Usb Rosa",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_873930-MLB118105440453_092026-F.jpg",
-   "link": "https://meli.la/2664xZo",
-   "preco": 179.55,
-   "aPartirDe": false,
-   "precoAntes": 399,
-   "desconto": 55,
-   "youtube": "https://youtube.com/shorts/GEvVPiT3r7o",
-   "em": 1797201049897
   }
  ]
 }

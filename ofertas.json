@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798837246960,
+ "atualizadoEm": 1798842653298,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 157,
+   "titulo": "Airfryer Forno Philips Walita Ai551/09 Preto",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_917036-MLA88408497723_072025-F.jpg",
+   "link": "https://meli.la/17mziia",
+   "preco": 604,
+   "aPartirDe": false,
+   "precoAntes": 1459,
+   "desconto": 58,
+   "youtube": "https://youtube.com/shorts/BOSEid4UAt0",
+   "em": 1798842652878
+  },
   {
    "numero": 156,
    "titulo": "Pista De Carrinhos Bombeiros Brinquedo Infantil Corrida Vermelho",
@@ -508,19 +521,6 @@
    "desconto": 55,
    "youtube": "https://youtube.com/shorts/iWlHHNTTp0M",
    "em": 1797381062276
-  },
-  {
-   "numero": 116,
-   "titulo": "Figura de Ação DC Premiere Superman™ 12\", Multicolor, Plástico, Mattel | Brinquedo de super-herói, fato clássico vermelho e azul com capa de tecido, design detalhado, JMD69",
-   "loja": "amazon",
-   "imagem": "https://m.media-amazon.com/images/I/51Cj84PLf6L._AC_SL1000_.jpg",
-   "link": "https://www.amazon.com.br/dp/B0G43VVHFQ?tag=valeoclick0e-20",
-   "preco": 57.39,
-   "aPartirDe": false,
-   "precoAntes": 119.99,
-   "desconto": 52,
-   "youtube": "https://youtube.com/shorts/rEaEjm4-uRU",
-   "em": 1797373832435
   }
  ]
 }

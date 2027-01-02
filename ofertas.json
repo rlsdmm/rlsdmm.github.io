@@ -1,7 +1,20 @@
 {
- "atualizadoEm": 1798842653298,
+ "atualizadoEm": 1798849852973,
  "grupo": "https://chat.whatsapp.com/Bn8Uh59Grik5MwvQ0dSTJq",
  "ofertas": [
+  {
+   "numero": 158,
+   "titulo": "Lençol Avulso Solteiro C/ Elástico 600 Fios Algodão Egípcio",
+   "loja": "mercadolivre",
+   "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_743772-MLB112987131673_062026-AB-lencol-avulso-solteiro-c-elastico-600-fios-algodo-egipcio.jpg",
+   "link": "https://meli.la/1nvWgpn",
+   "preco": 34.95,
+   "aPartirDe": false,
+   "precoAntes": 69.9,
+   "desconto": 50,
+   "youtube": "https://youtube.com/shorts/tHn2ujTnuHQ",
+   "em": 1798849852497
+  },
   {
    "numero": 157,
    "titulo": "Airfryer Forno Philips Walita Ai551/09 Preto",
@@ -508,19 +521,6 @@
    "desconto": 60,
    "youtube": "https://youtube.com/shorts/o_yg0bvvOnk",
    "em": 1797454826325
-  },
-  {
-   "numero": 117,
-   "titulo": "Cachorro Robô Brinquedo Infantil Techpup Conect Brinq Não Aplicável Azul",
-   "loja": "mercadolivre",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_943652-MLA99964695743_112025-F.jpg",
-   "link": "https://meli.la/1oKCf4z",
-   "preco": 123.29,
-   "aPartirDe": false,
-   "precoAntes": 279.9,
-   "desconto": 55,
-   "youtube": "https://youtube.com/shorts/iWlHHNTTp0M",
-   "em": 1797381062276
   }
  ]
 }
